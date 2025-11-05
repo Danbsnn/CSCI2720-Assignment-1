@@ -1,0 +1,324 @@
+<!-- I declare that the lab work here submitted is original
+except for source material explicitly acknowledged,
+and that the same or closely related material has not been
+previously submitted for another course.
+I also acknowledge that I am aware of University policy and
+regulations on honesty in academic work, and of the disciplinary
+guidelines and procedures applicable to breaches of such
+policy and regulations, as contained in the website.
+University Guideline on Academic Honesty:
+https://www.cuhk.edu.hk/policy/academichonesty/
+Student Name : Daniel Bo Shen Pei Purroy
+Student ID : 1155256307
+Class/Section : CSCI
+Date : 2025-10-23 -->
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max Planck — Physicist</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- MathJax for rendering LaTeX -->
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="hidden.js" defer></script>
+</head>
+<body>
+  <header class="bg-primary text-white p-4">
+    <div class="header-atom" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <h1 class="mb-0">Max Planck</h1>
+      <p class="lead mb-0">Theoretical Physicist — Father of Quantum Theory</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <div class="container">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="home.html" aria-current="page">
+              <i class="bi bi-house-fill"></i> Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Theory">
+              <i class="bi bi-lightning-fill"></i> Theory
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Comments">
+              <i class="bi bi-chat-left-text-fill"></i> Comments
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Credits">
+              <i class="bi bi-people-fill"></i> Credits
+            </a>
+          </li>
+          <li class="nav-item">
+            <!-- This is the toggle button link -->
+            <button id="showToggle" class="nav-link btn btn-primary">Show</button>
+          </li>
+        </ul>
+      </div>  
+    </div>
+  </nav>
+
+  <div id="toggleSection" class="text-center" style="display: none;">
+    <div class="btn-group w-100" role="group" aria-label="Task buttons">
+        <button id="fontIncrease" class="btn btn-success toggle-btn">Task 1: Font Size +</button>
+        <button id="fontDecrease" class="btn btn-danger toggle-btn">Task 1: Font Size -</button>
+        <button id="spotlightBtn" class="btn btn-secondary toggle-btn">Task 2: Spotlight</button>
+        <button id="timeBtn" class="btn btn-primary toggle-btn">Task 3: Bootstrap</button>
+    </div>
+  </div>
+
+  <div id="spotlightArea">
+    <h4>Spotlight</h4>
+    <ul id="spotlightList"></ul>
+  </div>  
+
+  <div class="container">
+    <div class="row">
+      <aside class="col-lg-4 mb-4 order-lg-first">
+        <div class="card">
+          <img src="images/Max_Planck_1878.GIF" class="card-img-top" alt="Max Planck">
+          <div class="card-body">
+            <h5 class="card-title">Max Planck (1858–1947)</h5>
+            <p class="card-text">German theoretical physicist who originated quantum theory, profoundly changing our understanding of atomic and subatomic processes.</p>
+            <ul class="list-unstyled">
+              <li><strong>Born:</strong> Kiel, Germany</li>
+              <li><strong>Known for:</strong> Planck constant, quantum hypothesis</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+      <main class="col-lg-8">
+        <section class="mb-4 breadText">
+          <h2>Introduction</h2>
+          <p>Max Karl Ernst Ludwig Planck was a German physicist whose work on blackbody radiation led him to propose that energy is quantized. His hypothesis in 1900 marked the birth of quantum theory and earned him the Nobel Prize in Physics in 1918.</p>
+          <h2>Biography</h2>
+          <h4>Early Life and Education</h4>
+          <p>Max Planck was born on <strong>April 23, 1858</strong>, in Kiel, Germany, into an academically inclined family. His father, Wilhelm Planck, was a law professor, and his mother, Emma Patzig, came from a scholarly background. Max showed early aptitude in mathematics and physics, and he pursued studies at the <strong>University of Munich</strong> and later at the <strong>University of Berlin</strong>, where he was influenced by eminent physicists such as <strong>Hermann von Helmholtz</strong> and <strong>Gustav Kirchhoff</strong>.</p>
+          <h4>Academic Career</h4>
+          <p>Planck began his academic career as a lecturer at the <strong>University of Munich</strong> and later became a professor at the <strong>University of Kiel</strong> and the <strong>University of Berlin</strong>. He initially worked on thermodynamics, particularly the <strong>second law</strong>, but his curiosity soon led him to investigate the nature of blackbody radiation—a phenomenon that classical physics could not adequately explain.</p>
+          <h4>The Birth of Quantum Theory</h4>
+          <p>In <strong>1900</strong>, Planck made his groundbreaking contribution to physics: he proposed that energy is not continuous but quantized, existing in discrete "packets" called <strong>quanta</strong>. He introduced the <strong>Planck constant (h)</strong>, a fundamental physical constant that became central to quantum mechanics. This work marked the birth of quantum theory, fundamentally challenging classical ideas of energy and radiation. Although Planck himself was initially cautious about the philosophical implications, his discovery paved the way for the quantum revolution.</p>
+          <h4>Later Life and Legacy</h4>
+          <p>Throughout his career, Planck received numerous honors, including the <strong>Nobel Prize in Physics in 1918</strong> for his work on energy quanta. He was also deeply involved in academic administration and served as president of the <strong>Kaiser Wilhelm Society</strong> (later the Max Planck Society) during turbulent periods in German history. Tragically, he endured personal losses, including the death of several of his children during World War II, yet he remained committed to science and reason.</p>
+          <p>Planck died on <strong>October 4, 1947</strong>, in Göttingen, Germany, at the age of 89. His legacy endures not only through quantum theory but also in institutions like the <strong>Max Planck Society</strong>, which continues to support cutting-edge research across disciplines.</p>
+        </section>
+        <section class="wave-section mb-4 breadText">
+          <h2>Contributions</h2>
+          <ul>
+            <li>Planck's law of blackbody radiation</li>
+            <li>Introduction of the Planck constant (h)</li>
+            <li>Foundations of quantum theory and the concept of energy quanta</li>
+            <li>Nobel Prize in Physics (1918)</li>
+          </ul>
+          <h2>Impact and Legacy</h2>
+          <ul>
+            <li>Laid groundwork for quantum mechanics</li>
+            <li>Influenced Einstein, Bohr and later generations of physicists</li>
+            <li>Planck constant remains central in modern physics and metrology</li>
+          </ul>
+        </section>
+        <section id="Theory" class="mb-4 breadText">
+          <h2>Introduction to Quantum Theory</h2>
+          <p>Classical physics in the late 19th century could not explain the observed spectrum of blackbody radiation. Classical models predicted the so-called "ultraviolet catastrophe," implying infinite energy emission at short wavelengths, which clearly contradicted experimental observations. Max Planck resolved this by proposing that energy is not continuous, but rather emitted in discrete units, or "quanta."</p>
+          <p>This quantization hypothesis formed the cornerstone of <strong>quantum theory</strong> and introduced a fundamental constant, now known as the <strong>Planck constant (h)</strong>.</p>
+
+          <h2>Planck's Law</h2>
+          <p>Planck derived the spectral distribution of blackbody radiation using the concept of quantized energy. Each oscillator of frequency &nu; in the cavity walls could only emit or absorb energy in multiples of <em>hν</em>. This leads to the <strong>Planck radiation formula:</strong></p>
+
+          <div class="math-display">
+            $$B_\nu(\nu,T)=\frac{2h\nu^{3}}{c^{2}}\cdot\frac{1}{e^{\frac{h\nu}{k_{\mathrm{B}}T}}-1}$$
+            <p class="eq-desc">Spectral radiance per frequency for a blackbody at temperature T, where h is the Planck constant, k<sub>B</sub> is the Boltzmann constant, and c is the speed of light.</p>
+          </div>
+
+          <p>At low frequencies (long wavelengths), Planck's law reduces to the classical Rayleigh–Jeans law. At high frequencies (short wavelengths), it avoids the ultraviolet catastrophe, providing excellent agreement with experiment.</p>
+        </section>
+
+        <section class="mb-4 breadText">
+          <h2>Key Equations</h2>
+          <div class="math-display">
+            $$E = h\nu$$
+            <p class="eq-desc">Energy of a single quantum (photon) of frequency &nu;.</p>
+          </div>
+
+          <div class="math-display">
+            $$j^\star = \sigma T^4$$
+            <p class="eq-desc">Stefan–Boltzmann law: total power radiated per unit area of a blackbody is proportional to the fourth power of its temperature.</p>
+          </div>
+
+          <div class="math-display">
+            $$\lambda_\text{max} T = b$$
+            <p class="eq-desc">Wien's displacement law: wavelength of maximum emission decreases as temperature increases, where b ≈ 2.897×10⁻³ m·K.</p>
+          </div>
+
+          <h2>Physical Constants</h2>
+          <div class="table-responsive">
+            <table class="table table-bordered">
+              <thead>
+                <tr>
+                  <th>Constant</th>
+                  <th>Symbol</th>
+                  <th>Value (SI)</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Planck constant</td>
+                  <td>h</td>
+                  <td>6.62607015×10⁻³⁴ J·s</td>
+                  <td>Relates photon energy to frequency: E = hν</td>
+                </tr>
+                <tr>
+                  <td>Speed of light</td>
+                  <td>c</td>
+                  <td>2.99792458×10⁸ m/s</td>
+                  <td>Propagation speed of light in vacuum</td>
+                </tr>
+                <tr>
+                  <td>Boltzmann constant</td>
+                  <td>k<sub>B</sub></td>
+                  <td>1.380649×10⁻²³ J/K</td>
+                  <td>Relates temperature to energy scale</td>
+                </tr>
+                <tr>
+                  <td>Stefan–Boltzmann constant</td>
+                  <td>σ</td>
+                  <td>5.670374419×10⁻⁸ W·m⁻²·K⁻⁴</td>
+                  <td>Total radiated power of blackbody: j* = σT⁴</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="mb-4 breadText">
+          <h2>Conceptual Implications</h2>
+          <ul>
+            <li>Energy quantization: Fundamental departure from classical continuous energy models.</li>
+            <li>Introduction of the photon concept (Einstein later extended this idea to explain the photoelectric effect).</li>
+            <li>Foundation for quantum mechanics, leading to wave-particle duality and Heisenberg uncertainty principle.</li>
+            <li>Explains blackbody radiation, specific heats of solids at low temperatures, and other quantum phenomena.</li>
+            <li>Planck’s constant serves as a bridge between macroscopic thermodynamics and microscopic quantum mechanics.</li>
+          </ul>
+      
+          <h2>Derivation Overview</h2>
+          <p>Planck assumed the energy of oscillators in a cavity is quantized and that the probability of an oscillator having energy E follows the Boltzmann factor:</p>
+          <div class="math-display">
+            $$P(E) \propto e^{-E/k_B T}$$
+            <p class="eq-desc">Probability of oscillator energy E at temperature T.</p>
+          </div>
+          <p>By summing over discrete energies E = nhν, Planck derived the average energy of an oscillator and obtained the spectral energy density of blackbody radiation.</p>
+        </section>
+
+        <section class="wave-section breadText">
+          <h2>Further Reading</h2>
+          <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Planck%27s_law" target="_blank" rel="noopener">Planck's law and the 1900 work on blackbody radiation (Wikipedia)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Quantum_mechanics" target="_blank" rel="noopener">Introduction to quantum mechanics (Wikipedia)</a></li>
+            <li><a href="https://physics.info/planck/" target="_blank" rel="noopener">Detailed discussion of Planck's derivation and historical context</a></li>
+          </ul>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div class="modal fade" id="timeModal" tabindex="-1" aria-labelledby="timeModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="timeModalLabel">Current Time</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p id="currentTimeText"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <hr>
+    <!-- NOTE!!! The code below is not entirely mine, but adapted from a lab. -->
+    <div class="container my-4 px-3"> <!-- use smaller, responsive padding -->
+      <div id="Comments">
+        <div id="c1001" class="d-flex flex-wrap align-items-center mb-3">
+          <div class="flex-shrink-0 me-3">
+            <svg height="80" width="80" class="img-fluid">
+              <circle cx="40" cy="40" r="35" fill="green"></circle>
+            </svg>
+          </div>
+          <div class="flex-grow-1 text-break"> <!-- allow text to wrap -->
+            <h5 class="mb-1">svensvensson@gmail.se</h5>
+            <p class="mb-0">Max Planck was a genius!</p>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+      
+      <h6>Add your comment:</h6>
+      <form>
+        <div class="mb-3">
+          <label for="new-email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="new-email" placeholder="name@example.com">
+        </div>
+
+        <div class="mb-3">
+          <label for="new-comment" class="form-label">Comment</label>
+          <textarea class="form-control" id="new-comment" rows="3"></textarea>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="new-color" id="new-color-red" value="red">
+          <label class="form-check-label" for="new-color-red">Red</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="new-color" id="new-color-green" value="green">
+          <label class="form-check-label" for="new-color-green">Green</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="new-color" id="new-color-yellow" value="yellow">
+          <label class="form-check-label" for="new-color-yellow">Yellow</label>
+        </div>
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="radio" name="new-color" id="new-color-blue" value="blue">
+          <label class="form-check-label" for="new-color-blue">Blue</label>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="btn btn-primary" onclick="processform()">Add comment</button>
+        </div>
+      </form>
+    </div>
+
+
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <div class="container" id="Credits">
+      &copy; 2025 Daniel Bo Shen Pei Purroy. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

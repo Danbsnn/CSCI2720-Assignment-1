@@ -1,0 +1,213 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(96,165,250,0.14), transparent 22%),
+    radial-gradient(circle at 85% 80%, rgba(99,102,241,0.08), transparent 30%),
+    linear-gradient(180deg, #ffffff 0%, #e6f6fb 45%, #d3eef7 100%),
+    radial-gradient(rgba(0,0,0,0.015) 1px, transparent 1px);
+  background-size: auto, auto, auto, 2.5rem 2.5rem; 
+  background-attachment: fixed;
+  color: #000;
+}
+
+/* Black navbar */
+.navbar-black {
+  background-color: #000 !important;
+  box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.28); 
+}
+
+/* Active nav link */
+.navbar-black .nav-link.active,
+.navbar-custom .nav-link.active {
+  color: #fff !important;
+  background: linear-gradient(90deg, rgba(153,228,180,0.18), rgba(150,222,198,0.12));
+  border: 0.0625rem solid rgba(140,218,169,0.22); 
+  border-radius: 0.5rem;
+  padding: 0.28125rem 0.5625rem; 
+  margin: 0 0.09375rem; 
+  box-shadow: 0 0.375rem 1.125rem rgba(16,185,129,0.12); 
+  transition: transform 0.08s ease, box-shadow 0.12s ease;
+}
+
+.navbar-black .nav-link.active:hover,
+.navbar-custom .nav-link.active:hover,
+.navbar-black .nav-link.active:focus,
+.navbar-custom .nav-link.active:focus {
+  transform: translateY(-0.125rem); /* 2px → 0.125rem */
+  box-shadow: 0 0.625rem 1.625rem rgba(16,185,129,0.16); 
+}
+
+/* Smooth transitions for nav links */
+.navbar-black .nav-link,
+.navbar-custom .nav-link {
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+/* Responsive math display */
+.math-display {
+  max-width: 100%;
+  margin: 1rem 0;
+  text-align: center;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.25rem 0.5rem;
+  /* font-size: clamp(1rem, 4vw, 1.6rem); */
+  line-height: 1.15;
+}
+
+/* Equation description */
+.eq-desc {
+  margin: 0.25rem 0 0.75rem;
+  color: #6c757d;
+  font-size: 0.95rem;
+}
+
+/* Header layout and decorative atom */
+header {
+  position: relative;
+  margin-bottom: 0 !important;
+}
+
+header .header-inner {
+  position: relative;
+  z-index: 2;
+  padding-left: 8.75rem;
+}
+
+header .header-atom {
+  position: absolute;
+  left: 0.0625rem; /* 1px → 0.0625rem */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 7.5rem; 
+  height: 7.5rem; 
+  background: url('images/atomic.png') center/contain no-repeat;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Mozilla Headline", Roboto, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Header title override */
+header .header-inner h1 {
+  font-family: 'Orbitron', "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+/* Remove gaps between header and navbar */
+header + .navbar,
+header + nav {
+  margin-top: 0 !important;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 576px) { 
+  header .header-inner {
+    padding-left: 1rem;
+  }
+
+  header .header-inner .lead {
+    font-size: 0.85rem;
+    line-height: 1.1;
+    margin-bottom: 0;
+  }
+
+  header .header-atom {
+    width: 4.5rem; 
+    height: 4.5rem; 
+    left: 0.5rem;
+  }
+  #toggleSection .btn {
+    font-size: 0.8rem;   /* smaller text */
+    padding: 0.3rem 0.4rem; /* tighter padding so they fit in one row */
+  }
+}
+
+/* Ensure Bootstrap tables inherit page background */
+.table th,
+.table td {
+  background-color: inherit !important;
+}
+
+section {
+  position: relative;
+  background-color: #f0f7f7;
+  padding: 0.625rem 1.25rem; 
+  margin-bottom: 2.5rem; 
+  border-radius: 0.0625rem; 
+  overflow: hidden;
+}
+
+section.wave-section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1.25rem; 
+  
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20'%3E%3Cpath fill='%23a8d5a380' d='M0 10 C 25 20, 75 0, 100 10 L 100 20 L 0 20 Z'/%3E%3C/svg%3E");
+  animation: wave-move 4s linear infinite;
+}
+
+@keyframes wave-move {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 6.25rem; /* 100px → 6.25rem */
+  }
+}
+
+#toggleSection {
+  margin-top: -1.5625rem;
+  margin-bottom: 0.625rem; 
+  padding: 0.625rem 0.625rem; 
+}
+
+.btn-group .btn {
+  margin: 0 1rem; /* Adds a little space between buttons */
+  border-radius: 0.375rem !important; /* Restores rounded corners */
+}
+.btn-group {
+  border-radius: 0.375rem; /* Ensures the container itself is rounded */
+}
+
+#spotlightArea {
+  position: fixed;       /* stays visible */
+  bottom: 1rem;          /* distance from bottom */
+  right: 1rem;           /* distance from right */
+  width: 220px;          /* slightly smaller width */
+  max-height: 40vh;      /* smaller height to avoid obstruction */
+  overflow-y: auto;      /* scroll if too many items */
+  background-color: #e0f7e9; /* light green */
+  border: 1px solid #a8d5a3;
+  border-radius: 0.5rem;
+  padding: 0.8rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  font-family: sans-serif;
+  z-index: 9999;         /* above content */
+  opacity: 0.9;          /* slightly transparent */
+  font-size: 0.9rem;     /* slightly smaller text */
+}
+
+#spotlightArea h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+#spotlightArea ul {
+  list-style-type: disc;
+  padding-left: 1rem;
+  margin: 0;
+}
+
